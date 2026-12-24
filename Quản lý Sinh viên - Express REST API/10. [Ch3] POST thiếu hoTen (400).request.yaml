@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/sinh-vien"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "maSV": "SV009",
+      "email": "thieu@example.com",
+      "maLop": "25CT114"
+    }
+order: 11000

@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/sinh-vien/SV001"
+method: GET
+order: 4000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/sinh-vien?maLop=25CT114"
+method: GET
+queryParams:
+  maLop: 25CT114
+order: 3000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/v1/sinh-vien/SV001"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "hoTen": "Nguyễn Minh Nhật",
+      "maLop": "25CT114"
+    }
+order: 6000

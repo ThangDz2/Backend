@@ -1,0 +1,4 @@
+$kind: collection
+description: Collection test toàn bộ CRUD API Quản lý Sinh viên (theo tài liệu Express & API).
+variables:
+  baseUrl: http://localhost:5000

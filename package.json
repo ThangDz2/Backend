@@ -1,0 +1,27 @@
+{
+  "name": "backend-quan-ly-sinh-vien",
+  "version": "1.0.0",
+  "description": "Backend REST API Quản lý Sinh viên & trang test API kiểu Postman (theo tài liệu Express & API)",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "check:db": "tsx src/scripts/check-db.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "sequelize": "^6.37.8",
+    "tedious": "^18.6.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
