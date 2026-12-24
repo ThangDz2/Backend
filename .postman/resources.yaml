@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: feaa9122-9106-462b-87e9-626d4a532356
+
+localResources:
+  collections:
+    - ../Quản lý Sinh viên - Express REST API
